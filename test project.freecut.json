@@ -1,0 +1,503 @@
+{
+  "version": 3,
+  "project": {
+    "name": "Untitled Freecut Project",
+    "stock_pieces": [
+      {
+        "id": 1,
+        "width": 132480000,
+        "length": 179200000,
+        "quantity": 100,
+        "pattern": "None"
+      }
+    ],
+    "cut_pieces": [
+      {
+        "id": 1,
+        "label": "Hangkast kort - Left cabinet side",
+        "width": 41088000,
+        "length": 134400000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 2,
+        "label": "Hangkast kort - Right cabinet side",
+        "width": 41088000,
+        "length": 134400000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 3,
+        "label": "Hangkast kort - Central panel",
+        "width": 41088000,
+        "length": 49664000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 4,
+        "label": "Hangkast kort - Cabinet top panel",
+        "width": 41088000,
+        "length": 58496000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 5,
+        "label": "Hangkast kort - Cabinet base",
+        "width": 41088000,
+        "length": 58496000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 6,
+        "label": "Hangkast kort - Fixed shelf",
+        "width": 41088000,
+        "length": 58496000,
+        "quantity": 2,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 7,
+        "label": "Hangkast kort - Drawer back panel",
+        "width": 9472000,
+        "length": 26240000,
+        "quantity": 4,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 8,
+        "label": "Hangkast kort - Drawer back panel",
+        "width": 13568000,
+        "length": 26240000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 9,
+        "label": "Hangkast kort - Drawer box front panel",
+        "width": 9472000,
+        "length": 26240000,
+        "quantity": 4,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 10,
+        "label": "Hangkast kort - Drawer box front panel",
+        "width": 13568000,
+        "length": 26240000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 11,
+        "label": "Hangkast kort - Drawer side",
+        "width": 9472000,
+        "length": 39872000,
+        "quantity": 8,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 12,
+        "label": "Hangkast kort - Drawer side",
+        "width": 13568000,
+        "length": 39872000,
+        "quantity": 2,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 13,
+        "label": "Hangkast lang - Left cabinet side",
+        "width": 41088000,
+        "length": 134400000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 14,
+        "label": "Hangkast lang - Right cabinet side",
+        "width": 41088000,
+        "length": 134400000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 15,
+        "label": "Hangkast lang - Cabinet top panel",
+        "width": 41088000,
+        "length": 28544000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 16,
+        "label": "Hangkast lang - Cabinet base",
+        "width": 41088000,
+        "length": 28544000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 17,
+        "label": "Hangkast lang - Fixed shelf",
+        "width": 41088000,
+        "length": 28544000,
+        "quantity": 2,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 18,
+        "label": "Hangkast lang - Drawer back panel",
+        "width": 9472000,
+        "length": 26112000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 19,
+        "label": "Hangkast lang - Drawer box front panel",
+        "width": 9472000,
+        "length": 26112000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 20,
+        "label": "Hangkast lang - Drawer side",
+        "width": 9472000,
+        "length": 39872000,
+        "quantity": 2,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 21,
+        "label": "Links - Left cabinet side",
+        "width": 41088000,
+        "length": 134400000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 22,
+        "label": "Links - Right cabinet side",
+        "width": 41088000,
+        "length": 134400000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 23,
+        "label": "Links - Cabinet top panel",
+        "width": 41088000,
+        "length": 23296000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 24,
+        "label": "Links - Cabinet base",
+        "width": 41088000,
+        "length": 23296000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 25,
+        "label": "Links - Fixed shelf",
+        "width": 41088000,
+        "length": 23296000,
+        "quantity": 2,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 26,
+        "label": "Links - Shelf",
+        "width": 41088000,
+        "length": 23296000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 27,
+        "label": "Links - Drawer back panel",
+        "width": 13568000,
+        "length": 20864000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 28,
+        "label": "Links - Drawer back panel",
+        "width": 9472000,
+        "length": 20864000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 29,
+        "label": "Links - Drawer box front panel",
+        "width": 13568000,
+        "length": 20864000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 30,
+        "label": "Links - Drawer box front panel",
+        "width": 9472000,
+        "length": 20864000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 31,
+        "label": "Links - Drawer side",
+        "width": 9472000,
+        "length": 39872000,
+        "quantity": 2,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 32,
+        "label": "Links - Drawer side",
+        "width": 13568000,
+        "length": 39872000,
+        "quantity": 2,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 33,
+        "label": "Midden - Left cabinet side",
+        "width": 41088000,
+        "length": 134400000,
+        "quantity": 2,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 34,
+        "label": "Midden - Right cabinet side",
+        "width": 41088000,
+        "length": 134400000,
+        "quantity": 2,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 35,
+        "label": "Midden - Cabinet top panel",
+        "width": 41088000,
+        "length": 23296000,
+        "quantity": 2,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 36,
+        "label": "Midden - Cabinet base",
+        "width": 41088000,
+        "length": 23296000,
+        "quantity": 2,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 37,
+        "label": "Midden - Fixed shelf",
+        "width": 41088000,
+        "length": 23296000,
+        "quantity": 6,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 38,
+        "label": "Midden - Shelf",
+        "width": 41088000,
+        "length": 23296000,
+        "quantity": 2,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 39,
+        "label": "Midden - Drawer back panel",
+        "width": 9472000,
+        "length": 20864000,
+        "quantity": 2,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 40,
+        "label": "Midden - Drawer box front panel",
+        "width": 9472000,
+        "length": 20864000,
+        "quantity": 2,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 41,
+        "label": "Midden - Drawer side",
+        "width": 9472000,
+        "length": 39872000,
+        "quantity": 4,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 42,
+        "label": "Rechts - Left cabinet side",
+        "width": 41088000,
+        "length": 134400000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 43,
+        "label": "Rechts - Right cabinet side",
+        "width": 41088000,
+        "length": 134400000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 44,
+        "label": "Rechts - Cabinet top panel",
+        "width": 41088000,
+        "length": 23296000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 45,
+        "label": "Rechts - Cabinet base",
+        "width": 41088000,
+        "length": 23296000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 46,
+        "label": "Rechts - Fixed shelf",
+        "width": 41088000,
+        "length": 23296000,
+        "quantity": 2,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 47,
+        "label": "Rechts - Shelf",
+        "width": 41088000,
+        "length": 23296000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 48,
+        "label": "Rechts - Drawer back panel",
+        "width": 13568000,
+        "length": 20864000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 49,
+        "label": "Rechts - Drawer back panel",
+        "width": 9472000,
+        "length": 20864000,
+        "quantity": 2,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 50,
+        "label": "Rechts - Drawer box front panel",
+        "width": 13568000,
+        "length": 20864000,
+        "quantity": 1,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 51,
+        "label": "Rechts - Drawer box front panel",
+        "width": 9472000,
+        "length": 20864000,
+        "quantity": 2,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 52,
+        "label": "Rechts - Drawer side",
+        "width": 9472000,
+        "length": 39872000,
+        "quantity": 4,
+        "pattern": "None",
+        "can_rotate": true
+      },
+      {
+        "id": 53,
+        "label": "Rechts - Drawer side",
+        "width": 13568000,
+        "length": 39872000,
+        "quantity": 2,
+        "pattern": "None",
+        "can_rotate": true
+      }
+    ],
+    "settings": {
+      "unit": "Millimeter",
+      "kerf_width": 256000,
+      "layout": "Guillotine",
+      "rotation_mode": "All",
+      "open_pdf_after_export": true,
+      "maximize_part_margin": true
+    }
+  },
+  "optimizer_effort": "Thorough"
+}
